@@ -1,0 +1,4380 @@
+{
+  "date": "2026-11-08",
+  "source": "Live EasyEDA API, schematic only",
+  "method": "Component/pin coordinates joined to wire segments and equal net labels; not a native ERC or full exported netlist",
+  "components": [
+    {
+      "ref": "U1",
+      "part": "STM32F072C8T6",
+      "name": "={Manufacturer Part}",
+      "props": {
+        "LCSC Part Name": "STM32F072C8T6",
+        "Supplier Footprint": "LQFP-48(7x7)",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20160816/1471343013459.pdf",
+        "Description": ""
+      },
+      "pins": [
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 675,
+          "y": 755,
+          "pinNumber": "2",
+          "pinName": "PC13",
+          "rotation": 0,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e63-e4",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 675,
+          "y": 745,
+          "pinNumber": "3",
+          "pinName": "PC14",
+          "rotation": 0,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e63-e8",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 675,
+          "y": 735,
+          "pinNumber": "4",
+          "pinName": "PC15",
+          "rotation": 0,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e63-e12",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 675,
+          "y": 705,
+          "pinNumber": "7",
+          "pinName": "NRST",
+          "rotation": 0,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e63-e16",
+          "noConnected": false,
+          "group": 15,
+          "nets": [
+            "NRST"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 555,
+          "y": 675,
+          "pinNumber": "10",
+          "pinName": "PA0",
+          "rotation": 180,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e63-e20",
+          "noConnected": false,
+          "group": 18,
+          "nets": [
+            "LED1"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 555,
+          "y": 665,
+          "pinNumber": "11",
+          "pinName": "PA1",
+          "rotation": 180,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e63-e24",
+          "noConnected": false,
+          "group": 23,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 555,
+          "y": 655,
+          "pinNumber": "12",
+          "pinName": "PA2",
+          "rotation": 180,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e63-e28",
+          "noConnected": false,
+          "group": 24,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 555,
+          "y": 645,
+          "pinNumber": "13",
+          "pinName": "PA3",
+          "rotation": 180,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e63-e32",
+          "noConnected": false,
+          "group": 25,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 555,
+          "y": 635,
+          "pinNumber": "14",
+          "pinName": "PA4",
+          "rotation": 180,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e63-e36",
+          "noConnected": false,
+          "group": 26,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 555,
+          "y": 625,
+          "pinNumber": "15",
+          "pinName": "PA5",
+          "rotation": 180,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e63-e40",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 555,
+          "y": 615,
+          "pinNumber": "16",
+          "pinName": "PA6",
+          "rotation": 180,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e63-e44",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 555,
+          "y": 605,
+          "pinNumber": "17",
+          "pinName": "PA7",
+          "rotation": 180,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e63-e48",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 555,
+          "y": 595,
+          "pinNumber": "29",
+          "pinName": "PA8",
+          "rotation": 180,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e63-e52",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 555,
+          "y": 585,
+          "pinNumber": "30",
+          "pinName": "PA9",
+          "rotation": 180,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e63-e56",
+          "noConnected": false,
+          "group": 14,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 555,
+          "y": 575,
+          "pinNumber": "31",
+          "pinName": "PA10",
+          "rotation": 180,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e63-e60",
+          "noConnected": false,
+          "group": 13,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 555,
+          "y": 565,
+          "pinNumber": "32",
+          "pinName": "PA11",
+          "rotation": 180,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e63-e64",
+          "noConnected": false,
+          "group": 8,
+          "nets": [
+            "JLINK_DM"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 555,
+          "y": 555,
+          "pinNumber": "33",
+          "pinName": "PA12",
+          "rotation": 180,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e63-e68",
+          "noConnected": false,
+          "group": 7,
+          "nets": [
+            "JLINK_DP"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 555,
+          "y": 545,
+          "pinNumber": "34",
+          "pinName": "PA13",
+          "rotation": 180,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e63-e72",
+          "noConnected": false,
+          "group": 9,
+          "nets": [
+            "SWDIO_OB"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 555,
+          "y": 535,
+          "pinNumber": "37",
+          "pinName": "PA14",
+          "rotation": 180,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e63-e76",
+          "noConnected": false,
+          "group": 10,
+          "nets": [
+            "SWCLK_OB"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 555,
+          "y": 525,
+          "pinNumber": "38",
+          "pinName": "PA15",
+          "rotation": 180,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e63-e80",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 675,
+          "y": 675,
+          "pinNumber": "18",
+          "pinName": "PB0",
+          "rotation": 0,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e63-e84",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 675,
+          "y": 665,
+          "pinNumber": "19",
+          "pinName": "PB1",
+          "rotation": 0,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e63-e88",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 675,
+          "y": 655,
+          "pinNumber": "20",
+          "pinName": "PB2",
+          "rotation": 0,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e63-e92",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 675,
+          "y": 645,
+          "pinNumber": "39",
+          "pinName": "PB3",
+          "rotation": 0,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e63-e96",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 675,
+          "y": 635,
+          "pinNumber": "40",
+          "pinName": "PB4",
+          "rotation": 0,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e63-e100",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 675,
+          "y": 625,
+          "pinNumber": "41",
+          "pinName": "PB5",
+          "rotation": 0,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e63-e104",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 675,
+          "y": 615,
+          "pinNumber": "42",
+          "pinName": "PB6",
+          "rotation": 0,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e63-e108",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 675,
+          "y": 605,
+          "pinNumber": "43",
+          "pinName": "PB7",
+          "rotation": 0,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e63-e112",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 675,
+          "y": 595,
+          "pinNumber": "45",
+          "pinName": "PB8",
+          "rotation": 0,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e63-e116",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 675,
+          "y": 585,
+          "pinNumber": "46",
+          "pinName": "PB9",
+          "rotation": 0,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e63-e120",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 675,
+          "y": 575,
+          "pinNumber": "21",
+          "pinName": "PB10",
+          "rotation": 0,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e63-e124",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 675,
+          "y": 565,
+          "pinNumber": "22",
+          "pinName": "PB11",
+          "rotation": 0,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e63-e128",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 675,
+          "y": 555,
+          "pinNumber": "25",
+          "pinName": "PB12",
+          "rotation": 0,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e63-e132",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 675,
+          "y": 545,
+          "pinNumber": "26",
+          "pinName": "PB13",
+          "rotation": 0,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e63-e136",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 675,
+          "y": 535,
+          "pinNumber": "27",
+          "pinName": "PB14",
+          "rotation": 0,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e63-e140",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 675,
+          "y": 525,
+          "pinNumber": "28",
+          "pinName": "PB15",
+          "rotation": 0,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e63-e144",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 675,
+          "y": 695,
+          "pinNumber": "44",
+          "pinName": "Boot0",
+          "rotation": 0,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e63-e148",
+          "noConnected": false,
+          "group": 1,
+          "nets": [
+            "GND"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 555,
+          "y": 775,
+          "pinNumber": "24",
+          "pinName": "VDD1",
+          "rotation": 180,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e63-e152",
+          "noConnected": false,
+          "group": 2,
+          "nets": [
+            "VCC3.3"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 555,
+          "y": 765,
+          "pinNumber": "36",
+          "pinName": "VDD2",
+          "rotation": 180,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e63-e156",
+          "noConnected": false,
+          "group": 2,
+          "nets": [
+            "VCC3.3"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 555,
+          "y": 755,
+          "pinNumber": "48",
+          "pinName": "VDD3",
+          "rotation": 180,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e63-e160",
+          "noConnected": false,
+          "group": 2,
+          "nets": [
+            "VCC3.3"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 555,
+          "y": 745,
+          "pinNumber": "9",
+          "pinName": "VDDA",
+          "rotation": 180,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e63-e164",
+          "noConnected": false,
+          "group": 2,
+          "nets": [
+            "VCC3.3"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 675,
+          "y": 775,
+          "pinNumber": "1",
+          "pinName": "VBAT",
+          "rotation": 0,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e63-e168",
+          "noConnected": false,
+          "group": 2,
+          "nets": [
+            "VCC3.3"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 555,
+          "y": 725,
+          "pinNumber": "23",
+          "pinName": "VSS1",
+          "rotation": 180,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e63-e172",
+          "noConnected": false,
+          "group": 1,
+          "nets": [
+            "GND"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 555,
+          "y": 715,
+          "pinNumber": "35",
+          "pinName": "VSS2",
+          "rotation": 180,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e63-e176",
+          "noConnected": false,
+          "group": 1,
+          "nets": [
+            "GND"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 555,
+          "y": 705,
+          "pinNumber": "47",
+          "pinName": "VSS3",
+          "rotation": 180,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e63-e180",
+          "noConnected": false,
+          "group": 1,
+          "nets": [
+            "GND"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 555,
+          "y": 695,
+          "pinNumber": "8",
+          "pinName": "VSSA",
+          "rotation": 180,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e63-e184",
+          "noConnected": false,
+          "group": 1,
+          "nets": [
+            "GND"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 675,
+          "y": 725,
+          "pinNumber": "5",
+          "pinName": "OSC_I",
+          "rotation": 0,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e63-e188",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 675,
+          "y": 715,
+          "pinNumber": "6",
+          "pinName": "OSC_O",
+          "rotation": 0,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e63-e192",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        }
+      ]
+    },
+    {
+      "ref": "U2",
+      "part": "ME6208A33M3G",
+      "name": "={Manufacturer Part}",
+      "props": {
+        "LCSC Part Name": "输入18V 输出3.3V 200mA",
+        "Supplier Footprint": "SOT-23",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20180719/C235314_F2180C808F252B997125710FED69CC70.pdf",
+        "Output Type": "固定",
+        "Output Polarity": "正",
+        "Number of Outputs": "1",
+        "Maximum Input Voltage": "18V",
+        "Output Voltage": "3.3V",
+        "Dropout Voltage": "1V@(200mA)",
+        "Output Current": "200mA",
+        "Power Supply Rejection Ratio (PSRR)": "-",
+        "Description": "输出类型:固定;输出极性:正;最大输入电压:18V;输出电压:3.3V;输出电流:200mA;电源纹波抑制比(PSRR):-;"
+      },
+      "pins": [
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 255,
+          "y": 705,
+          "pinNumber": "1",
+          "pinName": "VSS",
+          "rotation": 0,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e257-e4",
+          "noConnected": false,
+          "group": 1,
+          "nets": [
+            "GND"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 255,
+          "y": 695,
+          "pinNumber": "2",
+          "pinName": "VOUT",
+          "rotation": 0,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e257-e8",
+          "noConnected": false,
+          "group": 2,
+          "nets": [
+            "VCC3.3"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 255,
+          "y": 685,
+          "pinNumber": "3",
+          "pinName": "VIN",
+          "rotation": 0,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e257-e12",
+          "noConnected": false,
+          "group": 0,
+          "nets": []
+        }
+      ]
+    },
+    {
+      "ref": "F1",
+      "part": "SMD0805-010-24V",
+      "name": "={Manufacturer Part}",
+      "props": {
+        "LCSC Part Name": "24V 100mA 0805自恢复",
+        "Supplier Footprint": "0805",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20230404/065DFBBD97B50047427C65C19D90EC24.pdf",
+        "Operating Voltage (Max)": "24V",
+        "Current Rating (Max)": "100A",
+        "Hold Current": "100mA",
+        "Trip Current": "300mA",
+        "Description": "最大电压:24V;最大电流:100A;保持电流:100mA;跳闸电流:300mA;"
+      },
+      "pins": [
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 145,
+          "y": 645,
+          "pinNumber": "1",
+          "pinName": "1",
+          "rotation": 180,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e298-e3",
+          "noConnected": false,
+          "group": 56,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 215,
+          "y": 645,
+          "pinNumber": "2",
+          "pinName": "2",
+          "rotation": 0,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e298-e7",
+          "noConnected": false,
+          "group": 0,
+          "nets": []
+        }
+      ]
+    },
+    {
+      "ref": "C7",
+      "part": "CAP_0603",
+      "name": "={Value}",
+      "props": {
+        "Supplier Footprint": "0603",
+        "Value": "100nF",
+        "Description": ""
+      },
+      "pins": [
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 265,
+          "y": 605,
+          "pinNumber": "1",
+          "pinName": "1",
+          "rotation": 270,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e385-e17",
+          "noConnected": false,
+          "group": 1,
+          "nets": [
+            "GND"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 265,
+          "y": 645,
+          "pinNumber": "2",
+          "pinName": "2",
+          "rotation": 90,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e385-e29",
+          "noConnected": false,
+          "group": 0,
+          "nets": []
+        }
+      ]
+    },
+    {
+      "ref": "C6",
+      "part": "CAP_0603",
+      "name": "={Value}",
+      "props": {
+        "Value": "4.7UF",
+        "Supplier Footprint": "0603",
+        "Description": ""
+      },
+      "pins": [
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 225,
+          "y": 605,
+          "pinNumber": "1",
+          "pinName": "1",
+          "rotation": 270,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e409-e17",
+          "noConnected": false,
+          "group": 1,
+          "nets": [
+            "GND"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 225,
+          "y": 645,
+          "pinNumber": "2",
+          "pinName": "2",
+          "rotation": 90,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e409-e29",
+          "noConnected": false,
+          "group": 0,
+          "nets": []
+        }
+      ]
+    },
+    {
+      "ref": "C8",
+      "part": "CAP_0603",
+      "name": "={Value}",
+      "props": {
+        "Value": "10uF",
+        "Supplier Footprint": "0603",
+        "Description": ""
+      },
+      "pins": [
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 300,
+          "y": 605,
+          "pinNumber": "1",
+          "pinName": "1",
+          "rotation": 270,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e470-e17",
+          "noConnected": false,
+          "group": 1,
+          "nets": [
+            "GND"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 300,
+          "y": 645,
+          "pinNumber": "2",
+          "pinName": "2",
+          "rotation": 90,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e470-e29",
+          "noConnected": false,
+          "group": 2,
+          "nets": [
+            "VCC3.3"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "C9",
+      "part": "CAP_0603",
+      "name": "={Value}",
+      "props": {
+        "Supplier Footprint": "0603",
+        "Value": "100nF",
+        "Description": ""
+      },
+      "pins": [
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 325,
+          "y": 605,
+          "pinNumber": "1",
+          "pinName": "1",
+          "rotation": 270,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e495-e17",
+          "noConnected": false,
+          "group": 1,
+          "nets": [
+            "GND"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 325,
+          "y": 645,
+          "pinNumber": "2",
+          "pinName": "2",
+          "rotation": 90,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e495-e29",
+          "noConnected": false,
+          "group": 2,
+          "nets": [
+            "VCC3.3"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "C1",
+      "part": "CAP_0603",
+      "name": "={Value}",
+      "props": {
+        "Supplier Footprint": "0603",
+        "Value": "100nF",
+        "Description": ""
+      },
+      "pins": [
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 435,
+          "y": 735,
+          "pinNumber": "1",
+          "pinName": "1",
+          "rotation": 270,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e551-e17",
+          "noConnected": false,
+          "group": 1,
+          "nets": [
+            "GND"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 435,
+          "y": 775,
+          "pinNumber": "2",
+          "pinName": "2",
+          "rotation": 90,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e551-e29",
+          "noConnected": false,
+          "group": 2,
+          "nets": [
+            "VCC3.3"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "C2",
+      "part": "CAP_0603",
+      "name": "={Value}",
+      "props": {
+        "Supplier Footprint": "0603",
+        "Value": "100nF",
+        "Description": ""
+      },
+      "pins": [
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 460,
+          "y": 735,
+          "pinNumber": "1",
+          "pinName": "1",
+          "rotation": 270,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e575-e17",
+          "noConnected": false,
+          "group": 1,
+          "nets": [
+            "GND"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 460,
+          "y": 775,
+          "pinNumber": "2",
+          "pinName": "2",
+          "rotation": 90,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e575-e29",
+          "noConnected": false,
+          "group": 2,
+          "nets": [
+            "VCC3.3"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "C3",
+      "part": "CAP_0603",
+      "name": "={Value}",
+      "props": {
+        "Supplier Footprint": "0603",
+        "Value": "100nF",
+        "Description": ""
+      },
+      "pins": [
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 485,
+          "y": 735,
+          "pinNumber": "1",
+          "pinName": "1",
+          "rotation": 270,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e599-e17",
+          "noConnected": false,
+          "group": 1,
+          "nets": [
+            "GND"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 485,
+          "y": 775,
+          "pinNumber": "2",
+          "pinName": "2",
+          "rotation": 90,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e599-e29",
+          "noConnected": false,
+          "group": 2,
+          "nets": [
+            "VCC3.3"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "C4",
+      "part": "CAP_0603",
+      "name": "={Value}",
+      "props": {
+        "Supplier Footprint": "0603",
+        "Value": "100nF",
+        "Description": ""
+      },
+      "pins": [
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 510,
+          "y": 735,
+          "pinNumber": "1",
+          "pinName": "1",
+          "rotation": 270,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e623-e17",
+          "noConnected": false,
+          "group": 1,
+          "nets": [
+            "GND"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 510,
+          "y": 775,
+          "pinNumber": "2",
+          "pinName": "2",
+          "rotation": 90,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e623-e29",
+          "noConnected": false,
+          "group": 2,
+          "nets": [
+            "VCC3.3"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "C5",
+      "part": "CAP_0603",
+      "name": "={Value}",
+      "props": {
+        "Supplier Footprint": "0603",
+        "Value": "100nF",
+        "Description": ""
+      },
+      "pins": [
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 745,
+          "y": 660,
+          "pinNumber": "1",
+          "pinName": "1",
+          "rotation": 270,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e947-e17",
+          "noConnected": false,
+          "group": 1,
+          "nets": [
+            "GND"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 745,
+          "y": 700,
+          "pinNumber": "2",
+          "pinName": "2",
+          "rotation": 90,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e947-e29",
+          "noConnected": false,
+          "group": 15,
+          "nets": [
+            "NRST"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "R8",
+      "part": "Res_0603",
+      "name": "={Value}",
+      "props": {
+        "Value": "22R",
+        "Supplier Footprint": "0603",
+        "Description": ""
+      },
+      "pins": [
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 470,
+          "y": 575,
+          "pinNumber": "2",
+          "pinName": "2",
+          "rotation": 0,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e669-e17",
+          "noConnected": false,
+          "group": 13,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 430,
+          "y": 575,
+          "pinNumber": "1",
+          "pinName": "1",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e669-e29",
+          "noConnected": false,
+          "group": 12,
+          "nets": [
+            "R_RX"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "R7",
+      "part": "Res_0603",
+      "name": "={Value}",
+      "props": {
+        "Value": "22R",
+        "Supplier Footprint": "0603",
+        "Description": ""
+      },
+      "pins": [
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 470,
+          "y": 585,
+          "pinNumber": "2",
+          "pinName": "2",
+          "rotation": 0,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e694-e17",
+          "noConnected": false,
+          "group": 14,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 430,
+          "y": 585,
+          "pinNumber": "1",
+          "pinName": "1",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e694-e29",
+          "noConnected": false,
+          "group": 11,
+          "nets": [
+            "R_TX"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "R2",
+      "part": "Res_0603",
+      "name": "={Value}",
+      "props": {
+        "Value": "1K",
+        "Supplier Footprint": "0603",
+        "Description": ""
+      },
+      "pins": [
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 429.99999999999994,
+          "y": 680,
+          "pinNumber": "2",
+          "pinName": "2",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e719-e17",
+          "noConnected": false,
+          "group": 2,
+          "nets": [
+            "VCC3.3"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 469.99999999999994,
+          "y": 680,
+          "pinNumber": "1",
+          "pinName": "1",
+          "rotation": 0,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e719-e29",
+          "noConnected": false,
+          "group": 16,
+          "nets": []
+        }
+      ]
+    },
+    {
+      "ref": "R5",
+      "part": "Res_0603",
+      "name": "={Value}",
+      "props": {
+        "Supplier Footprint": "0603",
+        "Value": "10K",
+        "Description": ""
+      },
+      "pins": [
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 470,
+          "y": 645,
+          "pinNumber": "2",
+          "pinName": "2",
+          "rotation": 0,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e779-e17",
+          "noConnected": false,
+          "group": 25,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 430,
+          "y": 645,
+          "pinNumber": "1",
+          "pinName": "1",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e779-e29",
+          "noConnected": false,
+          "group": 2,
+          "nets": [
+            "VCC3.3"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "R6",
+      "part": "Res_0603",
+      "name": "={Value}",
+      "props": {
+        "Value": "22R",
+        "Supplier Footprint": "0603",
+        "Description": ""
+      },
+      "pins": [
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 470,
+          "y": 635,
+          "pinNumber": "2",
+          "pinName": "2",
+          "rotation": 0,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e804-e17",
+          "noConnected": false,
+          "group": 26,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 430,
+          "y": 635,
+          "pinNumber": "1",
+          "pinName": "1",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e804-e29",
+          "noConnected": false,
+          "group": 20,
+          "nets": [
+            "SWDIO"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "R4",
+      "part": "Res_0603",
+      "name": "={Value}",
+      "props": {
+        "Value": "22R",
+        "Supplier Footprint": "0603",
+        "Description": ""
+      },
+      "pins": [
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 470,
+          "y": 655,
+          "pinNumber": "2",
+          "pinName": "2",
+          "rotation": 0,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e829-e17",
+          "noConnected": false,
+          "group": 24,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 430,
+          "y": 655,
+          "pinNumber": "1",
+          "pinName": "1",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e829-e29",
+          "noConnected": false,
+          "group": 22,
+          "nets": [
+            "SWCLK"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "R3",
+      "part": "Res_0603",
+      "name": "={Value}",
+      "props": {
+        "Value": "22R",
+        "Supplier Footprint": "0603",
+        "Description": ""
+      },
+      "pins": [
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 470,
+          "y": 665,
+          "pinNumber": "2",
+          "pinName": "2",
+          "rotation": 0,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e854-e17",
+          "noConnected": false,
+          "group": 23,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 430,
+          "y": 665,
+          "pinNumber": "1",
+          "pinName": "1",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e854-e29",
+          "noConnected": false,
+          "group": 21,
+          "nets": [
+            "RST"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "R1",
+      "part": "Res_0603",
+      "name": "={Value}",
+      "props": {
+        "Supplier Footprint": "0603",
+        "Value": "10K",
+        "Description": ""
+      },
+      "pins": [
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 745,
+          "y": 709.9999999999999,
+          "pinNumber": "2",
+          "pinName": "2",
+          "rotation": 270,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e971-e17",
+          "noConnected": false,
+          "group": 15,
+          "nets": [
+            "NRST"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 745,
+          "y": 749.9999999999999,
+          "pinNumber": "1",
+          "pinName": "1",
+          "rotation": 90,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e971-e29",
+          "noConnected": false,
+          "group": 2,
+          "nets": [
+            "VCC3.3"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "LED1",
+      "part": "LED_0603-R",
+      "name": "",
+      "props": {
+        "Supplier Footprint": "0603",
+        "JLCPCB Part Class": "",
+        "Description": ""
+      },
+      "pins": [
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 515,
+          "y": 680,
+          "pinNumber": "1",
+          "pinName": "C",
+          "rotation": 0,
+          "pinLength": 15,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e744-e15",
+          "noConnected": false,
+          "group": 18,
+          "nets": [
+            "LED1"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 475,
+          "y": 680,
+          "pinNumber": "2",
+          "pinName": "A",
+          "rotation": 180,
+          "pinLength": 15,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e744-e27",
+          "noConnected": false,
+          "group": 16,
+          "nets": []
+        }
+      ]
+    },
+    {
+      "ref": "RST1",
+      "part": "测试点1.5x1.5mm",
+      "name": "",
+      "props": {
+        "Description": ""
+      },
+      "pins": [
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 850,
+          "y": 650,
+          "pinNumber": "1",
+          "pinName": "1",
+          "rotation": 0,
+          "pinLength": 20,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "IN",
+          "primitiveId": "e1070-e17",
+          "noConnected": false,
+          "group": 21,
+          "nets": [
+            "RST"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "USB1",
+      "part": "TYPE-CF-16P-RAT-LW",
+      "name": "TYPE-CF-16P-RAT-LW",
+      "props": {
+        "Origin Footprint": "TYPE-C-SMD_TYPE-CF-16P-RAT-LW",
+        "JLCPCB Part Class": "Extended Part",
+        "Description": ""
+      },
+      "pins": [
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 415,
+          "y": 470,
+          "pinNumber": "A1",
+          "pinName": "GND",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": "#000000",
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e1651-e5",
+          "noConnected": false,
+          "group": 1,
+          "nets": [
+            "GND"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 415,
+          "y": 460,
+          "pinNumber": "A4",
+          "pinName": "VBUS",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": "#880000",
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e1651-e9",
+          "noConnected": false,
+          "group": 35,
+          "nets": [
+            "VCC"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 415,
+          "y": 450,
+          "pinNumber": "B8",
+          "pinName": "SBU2",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": "#880000",
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e1651-e13",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 415,
+          "y": 440,
+          "pinNumber": "A5",
+          "pinName": "CC1",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": "#880000",
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e1651-e17",
+          "noConnected": false,
+          "group": 39,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 415,
+          "y": 430,
+          "pinNumber": "B7",
+          "pinName": "DN2",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": "#880000",
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e1651-e21",
+          "noConnected": false,
+          "group": 36,
+          "nets": [
+            "USB_DM"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 415,
+          "y": 420,
+          "pinNumber": "A6",
+          "pinName": "DP1",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": "#880000",
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e1651-e25",
+          "noConnected": false,
+          "group": 37,
+          "nets": [
+            "USB_DP"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 415,
+          "y": 410,
+          "pinNumber": "A7",
+          "pinName": "DN1",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": "#880000",
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e1651-e29",
+          "noConnected": false,
+          "group": 36,
+          "nets": [
+            "USB_DM"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 415,
+          "y": 400,
+          "pinNumber": "B6",
+          "pinName": "DP2",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": "#880000",
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e1651-e33",
+          "noConnected": false,
+          "group": 37,
+          "nets": [
+            "USB_DP"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 415,
+          "y": 390,
+          "pinNumber": "A8",
+          "pinName": "SBU1",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": "#880000",
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e1651-e37",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 415,
+          "y": 380,
+          "pinNumber": "B5",
+          "pinName": "CC2",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": "#880000",
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e1651-e41",
+          "noConnected": false,
+          "group": 40,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 415,
+          "y": 370,
+          "pinNumber": "A9",
+          "pinName": "VBUS",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": "#880000",
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e1651-e45",
+          "noConnected": false,
+          "group": 35,
+          "nets": [
+            "VCC"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 415,
+          "y": 360,
+          "pinNumber": "A12",
+          "pinName": "GND",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": "#000000",
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e1651-e49",
+          "noConnected": false,
+          "group": 1,
+          "nets": [
+            "GND"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 485,
+          "y": 410,
+          "pinNumber": "1",
+          "pinName": "EP",
+          "rotation": 0,
+          "pinLength": 10,
+          "pinColor": "#000000",
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e1651-e53",
+          "noConnected": false,
+          "group": 1,
+          "nets": [
+            "GND"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "R9",
+      "part": "10kΩ",
+      "name": "5.1kΩ",
+      "props": {
+        "Origin Footprint": "R0603",
+        "JLCPCB Part Class": "Extended Part",
+        "Description": ""
+      },
+      "pins": [
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 319.99999999999994,
+          "y": 440.00000000000006,
+          "pinNumber": "2",
+          "pinName": "2",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": "#880000",
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e1761-e4",
+          "noConnected": false,
+          "group": 1,
+          "nets": [
+            "GND"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 359.99999999999994,
+          "y": 440.00000000000006,
+          "pinNumber": "1",
+          "pinName": "1",
+          "rotation": 0,
+          "pinLength": 10,
+          "pinColor": "#880000",
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e1761-e8",
+          "noConnected": false,
+          "group": 39,
+          "nets": []
+        }
+      ]
+    },
+    {
+      "ref": "R10",
+      "part": "10kΩ",
+      "name": "5.1kΩ",
+      "props": {
+        "Origin Footprint": "R0603",
+        "JLCPCB Part Class": "Extended Part",
+        "Description": ""
+      },
+      "pins": [
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 319.99999999999994,
+          "y": 380.00000000000006,
+          "pinNumber": "2",
+          "pinName": "2",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": "#880000",
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e1786-e4",
+          "noConnected": false,
+          "group": 1,
+          "nets": [
+            "GND"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 359.99999999999994,
+          "y": 380.00000000000006,
+          "pinNumber": "1",
+          "pinName": "1",
+          "rotation": 0,
+          "pinLength": 10,
+          "pinColor": "#880000",
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e1786-e8",
+          "noConnected": false,
+          "group": 40,
+          "nets": []
+        }
+      ]
+    },
+    {
+      "ref": "U6",
+      "part": "ZX-PM2.54-1-16PY",
+      "name": "={Manufacturer Part}",
+      "props": {
+        "LCSC Part Name": "1x16P 间距:2.54mm 直插",
+        "Supplier Footprint": "插件,P=2.54mm",
+        "JLCPCB Part Class": "扩展库",
+        "Datasheet": "https://item.szlcsc.com/datasheet/ZX-PM2.54-1-16PY/8573995.html",
+        "Holes Structure": "1x16P",
+        "Pitch": "2.54mm",
+        "Row Spacing": "-",
+        "Circular Hole / Square Hole": "方孔",
+        "Mounting Type": "直插",
+        "Number of Rows": "单排",
+        "Number of Positions": "16P",
+        "Current Rating": "3A",
+        "Voltage Rating (Max)": "-",
+        "Holes Direction": "顶部",
+        "Insulation Height": "8.5mm",
+        "Contact Material": "-",
+        "Contact Plating": "金",
+        "Operating Temperature": "-40℃~+105℃",
+        "PIN Length": "3.2mm",
+        "Description": "插孔结构:1x16P;间距:2.54mm;行距:-;圆孔/方孔:方孔;安装方式:直插;排数:单排;总孔位数:16P;额定电流:3A;额定电压:-;插孔方向:顶部;塑高:8.5mm;触头材质:-;触头镀层:金;工作温度:-40℃~+105℃;"
+      },
+      "pins": [
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 655,
+          "y": 430,
+          "pinNumber": "1",
+          "pinName": "1",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e1861-e5",
+          "noConnected": false,
+          "group": 35,
+          "nets": [
+            "VCC"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 655,
+          "y": 420,
+          "pinNumber": "2",
+          "pinName": "2",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e1861-e9",
+          "noConnected": false,
+          "group": 35,
+          "nets": [
+            "VCC"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 655,
+          "y": 410,
+          "pinNumber": "3",
+          "pinName": "3",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e1861-e13",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 655,
+          "y": 400,
+          "pinNumber": "4",
+          "pinName": "4",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e1861-e17",
+          "noConnected": false,
+          "group": 1,
+          "nets": [
+            "GND"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 655,
+          "y": 390,
+          "pinNumber": "5",
+          "pinName": "5",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e1861-e21",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 655,
+          "y": 380,
+          "pinNumber": "6",
+          "pinName": "6",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e1861-e25",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 655,
+          "y": 370,
+          "pinNumber": "7",
+          "pinName": "7",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e1861-e29",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 655,
+          "y": 360,
+          "pinNumber": "8",
+          "pinName": "8",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e1861-e33",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 655,
+          "y": 350,
+          "pinNumber": "9",
+          "pinName": "9",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e1861-e37",
+          "noConnected": false,
+          "group": 51,
+          "nets": [
+            "PI_DM"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 655,
+          "y": 340,
+          "pinNumber": "10",
+          "pinName": "10",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e1861-e41",
+          "noConnected": false,
+          "group": 52,
+          "nets": [
+            "PI_DP"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 655,
+          "y": 330,
+          "pinNumber": "11",
+          "pinName": "11",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e1861-e45",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 655,
+          "y": 320,
+          "pinNumber": "12",
+          "pinName": "12",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e1861-e49",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 655,
+          "y": 310,
+          "pinNumber": "13",
+          "pinName": "13",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e1861-e53",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 655,
+          "y": 300,
+          "pinNumber": "14",
+          "pinName": "14",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e1861-e57",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 655,
+          "y": 290,
+          "pinNumber": "15",
+          "pinName": "15",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e1861-e61",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 655,
+          "y": 280,
+          "pinNumber": "16",
+          "pinName": "16",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e1861-e65",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        }
+      ]
+    },
+    {
+      "ref": "U7",
+      "part": "ZX-PM2.54-1-16PY",
+      "name": "={Manufacturer Part}",
+      "props": {
+        "LCSC Part Name": "1x16P 间距:2.54mm 直插",
+        "Supplier Footprint": "插件,P=2.54mm",
+        "JLCPCB Part Class": "扩展库",
+        "Datasheet": "https://item.szlcsc.com/datasheet/ZX-PM2.54-1-16PY/8573995.html",
+        "Holes Structure": "1x16P",
+        "Pitch": "2.54mm",
+        "Row Spacing": "-",
+        "Circular Hole / Square Hole": "方孔",
+        "Mounting Type": "直插",
+        "Number of Rows": "单排",
+        "Number of Positions": "16P",
+        "Current Rating": "3A",
+        "Voltage Rating (Max)": "-",
+        "Holes Direction": "顶部",
+        "Insulation Height": "8.5mm",
+        "Contact Material": "-",
+        "Contact Plating": "金",
+        "Operating Temperature": "-40℃~+105℃",
+        "PIN Length": "3.2mm",
+        "Description": "插孔结构:1x16P;间距:2.54mm;行距:-;圆孔/方孔:方孔;安装方式:直插;排数:单排;总孔位数:16P;额定电流:3A;额定电压:-;插孔方向:顶部;塑高:8.5mm;触头材质:-;触头镀层:金;工作温度:-40℃~+105℃;"
+      },
+      "pins": [
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 805,
+          "y": 280,
+          "pinNumber": "1",
+          "pinName": "1",
+          "rotation": 0,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e1948-e5",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 805,
+          "y": 290,
+          "pinNumber": "2",
+          "pinName": "2",
+          "rotation": 0,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e1948-e9",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 805,
+          "y": 300,
+          "pinNumber": "3",
+          "pinName": "3",
+          "rotation": 0,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e1948-e13",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 805,
+          "y": 310,
+          "pinNumber": "4",
+          "pinName": "4",
+          "rotation": 0,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e1948-e17",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 805,
+          "y": 320,
+          "pinNumber": "5",
+          "pinName": "5",
+          "rotation": 0,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e1948-e21",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 805,
+          "y": 330,
+          "pinNumber": "6",
+          "pinName": "6",
+          "rotation": 0,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e1948-e25",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 805,
+          "y": 340,
+          "pinNumber": "7",
+          "pinName": "7",
+          "rotation": 0,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e1948-e29",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 805,
+          "y": 350,
+          "pinNumber": "8",
+          "pinName": "8",
+          "rotation": 0,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e1948-e33",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 805,
+          "y": 360,
+          "pinNumber": "9",
+          "pinName": "9",
+          "rotation": 0,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e1948-e37",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 805,
+          "y": 370,
+          "pinNumber": "10",
+          "pinName": "10",
+          "rotation": 0,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e1948-e41",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 805,
+          "y": 380,
+          "pinNumber": "11",
+          "pinName": "11",
+          "rotation": 0,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e1948-e45",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 805,
+          "y": 390,
+          "pinNumber": "12",
+          "pinName": "12",
+          "rotation": 0,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e1948-e49",
+          "noConnected": false,
+          "group": 67,
+          "nets": [
+            "SDA"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 805,
+          "y": 400,
+          "pinNumber": "13",
+          "pinName": "13",
+          "rotation": 0,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e1948-e53",
+          "noConnected": false,
+          "group": 66,
+          "nets": [
+            "SCL"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 805,
+          "y": 410,
+          "pinNumber": "14",
+          "pinName": "14",
+          "rotation": 0,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e1948-e57",
+          "noConnected": false,
+          "group": 1,
+          "nets": [
+            "GND"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 805,
+          "y": 420,
+          "pinNumber": "15",
+          "pinName": "15",
+          "rotation": 0,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e1948-e61",
+          "noConnected": false,
+          "group": 12,
+          "nets": [
+            "R_RX"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 805,
+          "y": 430,
+          "pinNumber": "16",
+          "pinName": "16",
+          "rotation": 0,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e1948-e65",
+          "noConnected": false,
+          "group": 11,
+          "nets": [
+            "R_TX"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "U8",
+      "part": "SS54_C5200096",
+      "name": "={Manufacturer Part}",
+      "props": {
+        "LCSC Part Name": "IF:5A VR:40V VF:0.55V IFSM:150A",
+        "Supplier Footprint": "SMB",
+        "JLCPCB Part Class": "扩展库",
+        "Datasheet": "https://item.szlcsc.com/datasheet/SS54/5888311.html",
+        "Diode Configuration": "独立式",
+        "Voltage - Forward(Vf@If)": "550mV@5A",
+        "Voltage - DC Reverse(Vr)": "40V",
+        "Current - Rectified": "5A",
+        "Reverse Leakage Current (Ir)": "500uA",
+        "Operating Junction Temperature Range": "-55℃~+125℃",
+        "Non-Repetitive Peak Forward Surge Current": "150A",
+        "Description": "二极管配置:独立式;正向压降(Vf):550mV@5A;直流反向耐压(Vr):40V;整流电流:5A;"
+      },
+      "pins": [
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 100.00000000000003,
+          "y": 90,
+          "pinNumber": "2",
+          "pinName": "2",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e2289-e3",
+          "noConnected": false,
+          "group": 35,
+          "nets": [
+            "VCC"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 140.00000000000003,
+          "y": 90,
+          "pinNumber": "1",
+          "pinName": "1",
+          "rotation": 0,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e2289-e7",
+          "noConnected": false,
+          "group": 44,
+          "nets": []
+        }
+      ]
+    },
+    {
+      "ref": "U3",
+      "part": "SS54_C5200096",
+      "name": "={Manufacturer Part}",
+      "props": {
+        "LCSC Part Name": "IF:5A VR:40V VF:0.55V IFSM:150A",
+        "Supplier Footprint": "SMB",
+        "JLCPCB Part Class": "扩展库",
+        "Datasheet": "https://item.szlcsc.com/datasheet/SS54/5888311.html",
+        "Diode Configuration": "独立式",
+        "Voltage - Forward(Vf@If)": "550mV@5A",
+        "Voltage - DC Reverse(Vr)": "40V",
+        "Current - Rectified": "5A",
+        "Reverse Leakage Current (Ir)": "500uA",
+        "Operating Junction Temperature Range": "-55℃~+125℃",
+        "Non-Repetitive Peak Forward Surge Current": "150A",
+        "Description": "二极管配置:独立式;正向压降(Vf):550mV@5A;直流反向耐压(Vr):40V;整流电流:5A;"
+      },
+      "pins": [
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 80,
+          "y": 665,
+          "pinNumber": "2",
+          "pinName": "2",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e4484-e3",
+          "noConnected": false,
+          "group": 45,
+          "nets": [
+            "VCC_IN"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 120,
+          "y": 665,
+          "pinNumber": "1",
+          "pinName": "1",
+          "rotation": 0,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e4484-e7",
+          "noConnected": false,
+          "group": 56,
+          "nets": []
+        }
+      ]
+    },
+    {
+      "ref": "U4",
+      "part": "SS54_C5200096",
+      "name": "={Manufacturer Part}",
+      "props": {
+        "LCSC Part Name": "IF:5A VR:40V VF:0.55V IFSM:150A",
+        "Supplier Footprint": "SMB",
+        "JLCPCB Part Class": "扩展库",
+        "Datasheet": "https://item.szlcsc.com/datasheet/SS54/5888311.html",
+        "Diode Configuration": "独立式",
+        "Voltage - Forward(Vf@If)": "550mV@5A",
+        "Voltage - DC Reverse(Vr)": "40V",
+        "Current - Rectified": "5A",
+        "Reverse Leakage Current (Ir)": "500uA",
+        "Operating Junction Temperature Range": "-55℃~+125℃",
+        "Non-Repetitive Peak Forward Surge Current": "150A",
+        "Description": "二极管配置:独立式;正向压降(Vf):550mV@5A;直流反向耐压(Vr):40V;整流电流:5A;"
+      },
+      "pins": [
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 80.00000000000003,
+          "y": 610,
+          "pinNumber": "2",
+          "pinName": "2",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e4531-e3",
+          "noConnected": false,
+          "group": 35,
+          "nets": [
+            "VCC"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 120.00000000000003,
+          "y": 610,
+          "pinNumber": "1",
+          "pinName": "1",
+          "rotation": 0,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e4531-e7",
+          "noConnected": false,
+          "group": 56,
+          "nets": []
+        }
+      ]
+    },
+    {
+      "ref": "SW2",
+      "part": "XKB5858-Z-TP-75",
+      "name": "={Manufacturer Part}",
+      "props": {
+        "LCSC Part Name": "按键开关5.8*按键开关5.8贴片自锁开关 平头",
+        "Supplier Footprint": "SMD",
+        "JLCPCB Part Class": "扩展库",
+        "Datasheet": "https://item.szlcsc.com/datasheet/XKB5858-Z-TP-75/724370.html",
+        "Self Lock / No Lock": "自锁",
+        "Actuator Style": "方形按钮",
+        "Mounting Type": "立贴",
+        "Contact Current": "100mA",
+        "Voltage Rating": "30V",
+        "Actuator/Cap Color": "白色",
+        "With Lamp": "不带",
+        "Termination Style": "SMD接片",
+        "Operating Force": "1.6N",
+        "Operating Temperature": "-15℃~+55℃",
+        "Life": "10万次",
+        "Description": "自锁/无锁:自锁;安装方式:立贴;触点电流:100mA;额定电压:30V;带灯:不带;作用力:1.6N;工作寿命:10万次;"
+      },
+      "pins": [
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 215.00000000000006,
+          "y": 215.00000000000003,
+          "pinNumber": "1",
+          "pinName": "1",
+          "rotation": 90,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e3821-e18",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 205.00000000000006,
+          "y": 215.00000000000003,
+          "pinNumber": "2",
+          "pinName": "2",
+          "rotation": 90,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e3821-e22",
+          "noConnected": false,
+          "group": 46,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 195.00000000000006,
+          "y": 215.00000000000003,
+          "pinNumber": "3",
+          "pinName": "3",
+          "rotation": 90,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e3821-e26",
+          "noConnected": false,
+          "group": 45,
+          "nets": [
+            "VCC_IN"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 215.00000000000006,
+          "y": 155.00000000000003,
+          "pinNumber": "4",
+          "pinName": "4",
+          "rotation": 270,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e3821-e30",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 205.00000000000006,
+          "y": 155.00000000000003,
+          "pinNumber": "5",
+          "pinName": "5",
+          "rotation": 270,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e3821-e34",
+          "noConnected": false,
+          "group": 43,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 195.00000000000006,
+          "y": 155.00000000000003,
+          "pinNumber": "6",
+          "pinName": "6",
+          "rotation": 270,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e3821-e38",
+          "noConnected": false,
+          "group": 1,
+          "nets": [
+            "GND"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "SW1",
+      "part": "XKB5858-Z-TP-75",
+      "name": "={Manufacturer Part}",
+      "props": {
+        "LCSC Part Name": "按键开关5.8*按键开关5.8贴片自锁开关 平头",
+        "Supplier Footprint": "SMD",
+        "JLCPCB Part Class": "扩展库",
+        "Datasheet": "https://item.szlcsc.com/datasheet/XKB5858-Z-TP-75/724370.html",
+        "Self Lock / No Lock": "自锁",
+        "Actuator Style": "方形按钮",
+        "Mounting Type": "立贴",
+        "Contact Current": "100mA",
+        "Voltage Rating": "30V",
+        "Actuator/Cap Color": "白色",
+        "With Lamp": "不带",
+        "Termination Style": "SMD接片",
+        "Operating Force": "1.6N",
+        "Operating Temperature": "-15℃~+55℃",
+        "Life": "10万次",
+        "Description": "自锁/无锁:自锁;安装方式:立贴;触点电流:100mA;额定电压:30V;带灯:不带;作用力:1.6N;工作寿命:10万次;"
+      },
+      "pins": [
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 175,
+          "y": 435,
+          "pinNumber": "1",
+          "pinName": "1",
+          "rotation": 90,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e3982-e18",
+          "noConnected": false,
+          "group": 8,
+          "nets": [
+            "JLINK_DM"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 165,
+          "y": 435,
+          "pinNumber": "2",
+          "pinName": "2",
+          "rotation": 90,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e3982-e22",
+          "noConnected": false,
+          "group": 36,
+          "nets": [
+            "USB_DM"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 155,
+          "y": 435,
+          "pinNumber": "3",
+          "pinName": "3",
+          "rotation": 90,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e3982-e26",
+          "noConnected": false,
+          "group": 51,
+          "nets": [
+            "PI_DM"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 175,
+          "y": 375,
+          "pinNumber": "4",
+          "pinName": "4",
+          "rotation": 270,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e3982-e30",
+          "noConnected": false,
+          "group": 7,
+          "nets": [
+            "JLINK_DP"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 165,
+          "y": 375,
+          "pinNumber": "5",
+          "pinName": "5",
+          "rotation": 270,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e3982-e34",
+          "noConnected": false,
+          "group": 37,
+          "nets": [
+            "USB_DP"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 155,
+          "y": 375,
+          "pinNumber": "6",
+          "pinName": "6",
+          "rotation": 270,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e3982-e38",
+          "noConnected": false,
+          "group": 52,
+          "nets": [
+            "PI_DP"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "H2",
+      "part": "YZT1070-06104-04025-01",
+      "name": "={Manufacturer Part}",
+      "props": {
+        "LCSC Part Name": "间距:2.54mm",
+        "Supplier Footprint": "弯插,P=2.54mm",
+        "JLCPCB Part Class": "扩展库",
+        "Datasheet": "https://item.szlcsc.com/datasheet/YZT1070-06104-04025-01/23843861.html",
+        "Pitch": "2.54mm",
+        "Number of Pins": "4P",
+        "Description": "间距:2.54mm;总PIN位数:4P;"
+      },
+      "pins": [
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 1000,
+          "y": 755,
+          "pinNumber": "1",
+          "pinName": "1",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e5406-e5",
+          "noConnected": false,
+          "group": 2,
+          "nets": [
+            "VCC3.3"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 1000,
+          "y": 745,
+          "pinNumber": "2",
+          "pinName": "2",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e5406-e9",
+          "noConnected": false,
+          "group": 1,
+          "nets": [
+            "GND"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 1000,
+          "y": 735,
+          "pinNumber": "3",
+          "pinName": "3",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e5406-e13",
+          "noConnected": false,
+          "group": 20,
+          "nets": [
+            "SWDIO"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 1000,
+          "y": 725,
+          "pinNumber": "4",
+          "pinName": "4",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e5406-e17",
+          "noConnected": false,
+          "group": 22,
+          "nets": [
+            "SWCLK"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "H4",
+      "part": "PZ254V-11-02P",
+      "name": "={Manufacturer Part}",
+      "props": {
+        "LCSC Part Name": "1x2P 间距:2.54mm 方针 直插",
+        "Supplier Footprint": "插件,P=2.54mm",
+        "JLCPCB Part Class": "扩展库",
+        "Datasheet": "https://item.szlcsc.com/datasheet/PZ254V-11-02P/502957.html",
+        "Pin Structure": "1x2P",
+        "Pitch": "2.54mm",
+        "Row Spacing": "-",
+        "Circluar Pins/Square Pins": "方针",
+        "Mounting Type": "直插",
+        "Number of Rows": "单排",
+        "Number of Pins": "2P",
+        "Current Rating": "-",
+        "Voltage Rating (Max)": "-",
+        "Length of Mating Pin": "6mm",
+        "Insulation Height": "2.5mm",
+        "Length of End Connection Pin": "3mm",
+        "Contact Material": "黄铜",
+        "Contact Plating": "-",
+        "Operating Temperature": "-40℃~+105℃",
+        "Color": "黑色",
+        "Description": "插针结构:1x2P;间距:2.54mm;行距:-;圆针/方针:方针;安装方式:直插;排数:单排;总PIN位数:2P;额定电流:-;额定电压:-;配合针长度:6mm;塑高:2.5mm;端接针长度:3mm;触头材质:黄铜;触头镀层:-;工作温度:-40℃~+105℃;颜色:黑色;"
+      },
+      "pins": [
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 170,
+          "y": 90,
+          "pinNumber": "1",
+          "pinName": "1",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e6499-e5",
+          "noConnected": false,
+          "group": 44,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 170,
+          "y": 80,
+          "pinNumber": "2",
+          "pinName": "2",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e6499-e9",
+          "noConnected": false,
+          "group": 1,
+          "nets": [
+            "GND"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "CN2",
+      "part": "ZX-XH2.54-2PWT",
+      "name": "={Manufacturer Part}",
+      "props": {
+        "LCSC Part Name": "1x2P 间距:2.5mm 卧贴 系列:XH",
+        "Supplier Footprint": "SMD,P=2.5mm,卧贴",
+        "JLCPCB Part Class": "扩展库",
+        "Datasheet": "https://item.szlcsc.com/datasheet/ZX-XH2.54-2PWT/8427588.html",
+        "Pins Structure": "1x2P",
+        "Pitch": "2.5mm",
+        "Mounting Type": "卧贴",
+        "Reference Series": "XH",
+        "Number of Pins": "2P",
+        "Number of Rows": "1",
+        "Number of PINs Per Row": "2",
+        "Row Spacing": "-",
+        "Current Rating": "3A",
+        "Contact Material": "黄铜",
+        "Contact Plating": "锡",
+        "Operating Temperature": "-25℃~+85℃",
+        "Voltage Rating": "250V",
+        "Plastic Material": "-",
+        "Flame Retardant Rating": "-",
+        "Supplementary Features": "辅助焊脚",
+        "Color": "米色",
+        "Z-Height of the Board": "6.2mm",
+        "X-Length of Bottom Edge on Board (Spacing Line)": "10mm",
+        "Y-Width of Bottom Edge on Board": "10.5mm",
+        "Description": "插针结构:1x2P;间距:2.5mm;安装方式:卧贴;参考系列:XH;总PIN数:2P;排数:1;每排PIN数:2;行距:-;额定电流:3A;触头材质:黄铜;触头镀层:锡;工作温度:-25℃~+85℃;"
+      },
+      "pins": [
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 325,
+          "y": 225,
+          "pinNumber": "1",
+          "pinName": "1",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e6623-e5",
+          "noConnected": false,
+          "group": 46,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 325,
+          "y": 215,
+          "pinNumber": "2",
+          "pinName": "2",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e6623-e9",
+          "noConnected": false,
+          "group": 43,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 350,
+          "y": 195,
+          "pinNumber": "3",
+          "pinName": "3",
+          "rotation": 270,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e6623-e13",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 350,
+          "y": 245,
+          "pinNumber": "4",
+          "pinName": "4",
+          "rotation": 90,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e6623-e17",
+          "noConnected": true,
+          "group": null,
+          "nets": []
+        }
+      ]
+    },
+    {
+      "ref": "H5",
+      "part": "PZ254V-11-04P",
+      "name": "={Manufacturer Part}",
+      "props": {
+        "LCSC Part Name": "1x4P 间距:2.54mm 方针 直插",
+        "Supplier Footprint": "插件,P=2.54mm",
+        "JLCPCB Part Class": "扩展库",
+        "Datasheet": "https://item.szlcsc.com/datasheet/PZ254V-11-04P/2801085.html",
+        "Pin Structure": "1x4P",
+        "Pitch": "2.54mm",
+        "Row Spacing": "-",
+        "Circluar Pins/Square Pins": "方针",
+        "Mounting Type": "直插",
+        "Number of Rows": "单排",
+        "Number of Pins": "4P",
+        "Current Rating": "3A",
+        "Voltage Rating (Max)": "250V",
+        "Length of Mating Pin": "6mm",
+        "Insulation Height": "2.5mm",
+        "Length of End Connection Pin": "3mm",
+        "Contact Material": "-",
+        "Operating Temperature": "-40℃~+105℃",
+        "Color": "黑色",
+        "Description": "插针结构:1x4P;间距:2.54mm;行距:-;圆针/方针:方针;安装方式:直插;排数:单排;总PIN位数:4P;额定电流:3A;额定电压:250V;配合针长度:6mm;塑高:2.5mm;端接针长度:3mm;触头材质:-;工作温度:-40℃~+105℃;颜色:黑色;"
+      },
+      "pins": [
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 840,
+          "y": 755,
+          "pinNumber": "1",
+          "pinName": "1",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e6737-e5",
+          "noConnected": false,
+          "group": 2,
+          "nets": [
+            "VCC3.3"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 840,
+          "y": 745,
+          "pinNumber": "2",
+          "pinName": "2",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e6737-e9",
+          "noConnected": false,
+          "group": 1,
+          "nets": [
+            "GND"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 840,
+          "y": 735,
+          "pinNumber": "3",
+          "pinName": "3",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e6737-e13",
+          "noConnected": false,
+          "group": 9,
+          "nets": [
+            "SWDIO_OB"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 840,
+          "y": 725,
+          "pinNumber": "4",
+          "pinName": "4",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e6737-e17",
+          "noConnected": false,
+          "group": 10,
+          "nets": [
+            "SWCLK_OB"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "H6",
+      "part": "PZ254V-11-04P",
+      "name": "={Manufacturer Part}",
+      "props": {
+        "LCSC Part Name": "1x4P 间距:2.54mm 方针 直插",
+        "Supplier Footprint": "插件,P=2.54mm",
+        "JLCPCB Part Class": "扩展库",
+        "Datasheet": "https://item.szlcsc.com/datasheet/PZ254V-11-04P/2801085.html",
+        "Pin Structure": "1x4P",
+        "Pitch": "2.54mm",
+        "Row Spacing": "-",
+        "Circluar Pins/Square Pins": "方针",
+        "Mounting Type": "直插",
+        "Number of Rows": "单排",
+        "Number of Pins": "4P",
+        "Current Rating": "3A",
+        "Voltage Rating (Max)": "250V",
+        "Length of Mating Pin": "6mm",
+        "Insulation Height": "2.5mm",
+        "Length of End Connection Pin": "3mm",
+        "Contact Material": "-",
+        "Operating Temperature": "-40℃~+105℃",
+        "Color": "黑色",
+        "Description": "插针结构:1x4P;间距:2.54mm;行距:-;圆针/方针:方针;安装方式:直插;排数:单排;总PIN位数:4P;额定电流:3A;额定电压:250V;配合针长度:6mm;塑高:2.5mm;端接针长度:3mm;触头材质:-;工作温度:-40℃~+105℃;颜色:黑色;"
+      },
+      "pins": [
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 1010,
+          "y": 495,
+          "pinNumber": "1",
+          "pinName": "1",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e6839-e5",
+          "noConnected": false,
+          "group": 67,
+          "nets": [
+            "SDA"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 1010,
+          "y": 485,
+          "pinNumber": "2",
+          "pinName": "2",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e6839-e9",
+          "noConnected": false,
+          "group": 66,
+          "nets": [
+            "SCL"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 1010,
+          "y": 475,
+          "pinNumber": "3",
+          "pinName": "3",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e6839-e13",
+          "noConnected": false,
+          "group": 35,
+          "nets": [
+            "VCC"
+          ]
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 1010,
+          "y": 465,
+          "pinNumber": "4",
+          "pinName": "4",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e6839-e17",
+          "noConnected": false,
+          "group": 1,
+          "nets": [
+            "GND"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "SW3",
+      "part": "TS-1088-AR02016",
+      "name": "={Manufacturer Part}",
+      "props": {
+        "JLCPCB Part Class": "扩展库",
+        "LCSC Part Name": "4*3*2mm 立贴 轻触开关",
+        "Supplier Footprint": "SMD",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20200810/C720475_60D09DD6C54279ADDB2DC25100F1CC11.pdf",
+        "Circuit": "单刀单掷",
+        "Actuator Style": "圆形按钮",
+        "Operating Force": "160gf",
+        "Mounting Style": "立贴",
+        "Switch Length": "4mm",
+        "Switch Width": "3mm",
+        "Switch Height": "2mm",
+        "Strike Gundam": "不带",
+        "Contact Current": "50mA",
+        "Voltage Rating (DC)": "12V",
+        "Insulation Resistance": "100MΩ",
+        "Actuator/Cap Color": "黑色",
+        "Pin Style": "SMD接片",
+        "Mechanical Life": "10万次",
+        "Operating Temperature": "-30℃~+80℃",
+        "Description": "电路结构:单刀单掷;按钮形状:圆形按钮;作用力:160gf;安装方式:立贴;开关长度:4mm;开关宽度:3mm;开关高度:2mm;带支架:不带;触点电流:50mA;额定电压(DC):12V;绝缘电阻:100MΩ;机械寿命:10万次;"
+      },
+      "pins": [
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 965,
+          "y": 375,
+          "pinNumber": "2",
+          "pinName": "2",
+          "rotation": 0,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e7832-e3",
+          "noConnected": false,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 905,
+          "y": 375,
+          "pinNumber": "1",
+          "pinName": "1",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e7832-e7",
+          "noConnected": false,
+          "group": null,
+          "nets": []
+        }
+      ]
+    },
+    {
+      "ref": "SW4",
+      "part": "TS-1088-AR02016",
+      "name": "={Manufacturer Part}",
+      "props": {
+        "JLCPCB Part Class": "扩展库",
+        "LCSC Part Name": "4*3*2mm 立贴 轻触开关",
+        "Supplier Footprint": "SMD",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20200810/C720475_60D09DD6C54279ADDB2DC25100F1CC11.pdf",
+        "Circuit": "单刀单掷",
+        "Actuator Style": "圆形按钮",
+        "Operating Force": "160gf",
+        "Mounting Style": "立贴",
+        "Switch Length": "4mm",
+        "Switch Width": "3mm",
+        "Switch Height": "2mm",
+        "Strike Gundam": "不带",
+        "Contact Current": "50mA",
+        "Voltage Rating (DC)": "12V",
+        "Insulation Resistance": "100MΩ",
+        "Actuator/Cap Color": "黑色",
+        "Pin Style": "SMD接片",
+        "Mechanical Life": "10万次",
+        "Operating Temperature": "-30℃~+80℃",
+        "Description": "电路结构:单刀单掷;按钮形状:圆形按钮;作用力:160gf;安装方式:立贴;开关长度:4mm;开关宽度:3mm;开关高度:2mm;带支架:不带;触点电流:50mA;额定电压(DC):12V;绝缘电阻:100MΩ;机械寿命:10万次;"
+      },
+      "pins": [
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 1070,
+          "y": 375,
+          "pinNumber": "2",
+          "pinName": "2",
+          "rotation": 0,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e7877-e3",
+          "noConnected": false,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 1010,
+          "y": 375,
+          "pinNumber": "1",
+          "pinName": "1",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e7877-e7",
+          "noConnected": false,
+          "group": null,
+          "nets": []
+        }
+      ]
+    },
+    {
+      "ref": "SW5",
+      "part": "TS-1088-AR02016",
+      "name": "={Manufacturer Part}",
+      "props": {
+        "JLCPCB Part Class": "扩展库",
+        "LCSC Part Name": "4*3*2mm 立贴 轻触开关",
+        "Supplier Footprint": "SMD",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20200810/C720475_60D09DD6C54279ADDB2DC25100F1CC11.pdf",
+        "Circuit": "单刀单掷",
+        "Actuator Style": "圆形按钮",
+        "Operating Force": "160gf",
+        "Mounting Style": "立贴",
+        "Switch Length": "4mm",
+        "Switch Width": "3mm",
+        "Switch Height": "2mm",
+        "Strike Gundam": "不带",
+        "Contact Current": "50mA",
+        "Voltage Rating (DC)": "12V",
+        "Insulation Resistance": "100MΩ",
+        "Actuator/Cap Color": "黑色",
+        "Pin Style": "SMD接片",
+        "Mechanical Life": "10万次",
+        "Operating Temperature": "-30℃~+80℃",
+        "Description": "电路结构:单刀单掷;按钮形状:圆形按钮;作用力:160gf;安装方式:立贴;开关长度:4mm;开关宽度:3mm;开关高度:2mm;带支架:不带;触点电流:50mA;额定电压(DC):12V;绝缘电阻:100MΩ;机械寿命:10万次;"
+      },
+      "pins": [
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 960,
+          "y": 310,
+          "pinNumber": "2",
+          "pinName": "2",
+          "rotation": 0,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e7922-e3",
+          "noConnected": false,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 900,
+          "y": 310,
+          "pinNumber": "1",
+          "pinName": "1",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e7922-e7",
+          "noConnected": false,
+          "group": null,
+          "nets": []
+        }
+      ]
+    },
+    {
+      "ref": "SW6",
+      "part": "TS-1088-AR02016",
+      "name": "={Manufacturer Part}",
+      "props": {
+        "JLCPCB Part Class": "扩展库",
+        "LCSC Part Name": "4*3*2mm 立贴 轻触开关",
+        "Supplier Footprint": "SMD",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20200810/C720475_60D09DD6C54279ADDB2DC25100F1CC11.pdf",
+        "Circuit": "单刀单掷",
+        "Actuator Style": "圆形按钮",
+        "Operating Force": "160gf",
+        "Mounting Style": "立贴",
+        "Switch Length": "4mm",
+        "Switch Width": "3mm",
+        "Switch Height": "2mm",
+        "Strike Gundam": "不带",
+        "Contact Current": "50mA",
+        "Voltage Rating (DC)": "12V",
+        "Insulation Resistance": "100MΩ",
+        "Actuator/Cap Color": "黑色",
+        "Pin Style": "SMD接片",
+        "Mechanical Life": "10万次",
+        "Operating Temperature": "-30℃~+80℃",
+        "Description": "电路结构:单刀单掷;按钮形状:圆形按钮;作用力:160gf;安装方式:立贴;开关长度:4mm;开关宽度:3mm;开关高度:2mm;带支架:不带;触点电流:50mA;额定电压(DC):12V;绝缘电阻:100MΩ;机械寿命:10万次;"
+      },
+      "pins": [
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 1065,
+          "y": 310,
+          "pinNumber": "2",
+          "pinName": "2",
+          "rotation": 0,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e7967-e3",
+          "noConnected": false,
+          "group": null,
+          "nets": []
+        },
+        {
+          "async": true,
+          "primitiveType": "ComponentPin",
+          "x": 1005,
+          "y": 310,
+          "pinNumber": "1",
+          "pinName": "1",
+          "rotation": 180,
+          "pinLength": 10,
+          "pinColor": null,
+          "pinShape": "None",
+          "pinType": "Undefined",
+          "primitiveId": "e7967-e7",
+          "noConnected": false,
+          "group": null,
+          "nets": []
+        }
+      ]
+    }
+  ],
+  "wireCount": 77,
+  "netGroups": {
+    "0": {
+      "nets": [],
+      "pins": [
+        "U2.3(VIN)",
+        "F1.2(2)",
+        "C7.2(2)",
+        "C6.2(2)"
+      ]
+    },
+    "1": {
+      "nets": [
+        "GND"
+      ],
+      "pins": [
+        "U1.44(Boot0)",
+        "U1.23(VSS1)",
+        "U1.35(VSS2)",
+        "U1.47(VSS3)",
+        "U1.8(VSSA)",
+        "U2.1(VSS)",
+        "C7.1(1)",
+        "C6.1(1)",
+        "C8.1(1)",
+        "C9.1(1)",
+        "C1.1(1)",
+        "C2.1(1)",
+        "C3.1(1)",
+        "C4.1(1)",
+        "C5.1(1)",
+        "USB1.A1(GND)",
+        "USB1.A12(GND)",
+        "USB1.1(EP)",
+        "R9.2(2)",
+        "R10.2(2)",
+        "U6.4(4)",
+        "U7.14(14)",
+        "SW2.6(6)",
+        "H2.2(2)",
+        "H4.2(2)",
+        "H5.2(2)",
+        "H6.4(4)"
+      ]
+    },
+    "2": {
+      "nets": [
+        "VCC3.3"
+      ],
+      "pins": [
+        "U1.24(VDD1)",
+        "U1.36(VDD2)",
+        "U1.48(VDD3)",
+        "U1.9(VDDA)",
+        "U1.1(VBAT)",
+        "U2.2(VOUT)",
+        "C8.2(2)",
+        "C9.2(2)",
+        "C1.2(2)",
+        "C2.2(2)",
+        "C3.2(2)",
+        "C4.2(2)",
+        "R2.2(2)",
+        "R5.1(1)",
+        "R1.1(1)",
+        "H2.1(1)",
+        "H5.1(1)"
+      ]
+    },
+    "7": {
+      "nets": [
+        "JLINK_DP"
+      ],
+      "pins": [
+        "U1.33(PA12)",
+        "SW1.4(4)"
+      ]
+    },
+    "8": {
+      "nets": [
+        "JLINK_DM"
+      ],
+      "pins": [
+        "U1.32(PA11)",
+        "SW1.1(1)"
+      ]
+    },
+    "9": {
+      "nets": [
+        "SWDIO_OB"
+      ],
+      "pins": [
+        "U1.34(PA13)",
+        "H5.3(3)"
+      ]
+    },
+    "10": {
+      "nets": [
+        "SWCLK_OB"
+      ],
+      "pins": [
+        "U1.37(PA14)",
+        "H5.4(4)"
+      ]
+    },
+    "11": {
+      "nets": [
+        "R_TX"
+      ],
+      "pins": [
+        "R7.1(1)",
+        "U7.16(16)"
+      ]
+    },
+    "12": {
+      "nets": [
+        "R_RX"
+      ],
+      "pins": [
+        "R8.1(1)",
+        "U7.15(15)"
+      ]
+    },
+    "13": {
+      "nets": [],
+      "pins": [
+        "U1.31(PA10)",
+        "R8.2(2)"
+      ]
+    },
+    "14": {
+      "nets": [],
+      "pins": [
+        "U1.30(PA9)",
+        "R7.2(2)"
+      ]
+    },
+    "15": {
+      "nets": [
+        "NRST"
+      ],
+      "pins": [
+        "U1.7(NRST)",
+        "C5.2(2)",
+        "R1.2(2)"
+      ]
+    },
+    "16": {
+      "nets": [],
+      "pins": [
+        "R2.1(1)",
+        "LED1.2(A)"
+      ]
+    },
+    "18": {
+      "nets": [
+        "LED1"
+      ],
+      "pins": [
+        "U1.10(PA0)",
+        "LED1.1(C)"
+      ]
+    },
+    "20": {
+      "nets": [
+        "SWDIO"
+      ],
+      "pins": [
+        "R6.1(1)",
+        "H2.3(3)"
+      ]
+    },
+    "21": {
+      "nets": [
+        "RST"
+      ],
+      "pins": [
+        "R3.1(1)",
+        "RST1.1(1)"
+      ]
+    },
+    "22": {
+      "nets": [
+        "SWCLK"
+      ],
+      "pins": [
+        "R4.1(1)",
+        "H2.4(4)"
+      ]
+    },
+    "23": {
+      "nets": [],
+      "pins": [
+        "U1.11(PA1)",
+        "R3.2(2)"
+      ]
+    },
+    "24": {
+      "nets": [],
+      "pins": [
+        "U1.12(PA2)",
+        "R4.2(2)"
+      ]
+    },
+    "25": {
+      "nets": [],
+      "pins": [
+        "U1.13(PA3)",
+        "R5.2(2)"
+      ]
+    },
+    "26": {
+      "nets": [],
+      "pins": [
+        "U1.14(PA4)",
+        "R6.2(2)"
+      ]
+    },
+    "35": {
+      "nets": [
+        "VCC"
+      ],
+      "pins": [
+        "USB1.A4(VBUS)",
+        "USB1.A9(VBUS)",
+        "U6.1(1)",
+        "U6.2(2)",
+        "U8.2(2)",
+        "U4.2(2)",
+        "H6.3(3)"
+      ]
+    },
+    "36": {
+      "nets": [
+        "USB_DM"
+      ],
+      "pins": [
+        "USB1.B7(DN2)",
+        "USB1.A7(DN1)",
+        "SW1.2(2)"
+      ]
+    },
+    "37": {
+      "nets": [
+        "USB_DP"
+      ],
+      "pins": [
+        "USB1.A6(DP1)",
+        "USB1.B6(DP2)",
+        "SW1.5(5)"
+      ]
+    },
+    "39": {
+      "nets": [],
+      "pins": [
+        "USB1.A5(CC1)",
+        "R9.1(1)"
+      ]
+    },
+    "40": {
+      "nets": [],
+      "pins": [
+        "USB1.B5(CC2)",
+        "R10.1(1)"
+      ]
+    },
+    "43": {
+      "nets": [],
+      "pins": [
+        "SW2.5(5)",
+        "CN2.2(2)"
+      ]
+    },
+    "44": {
+      "nets": [],
+      "pins": [
+        "U8.1(1)",
+        "H4.1(1)"
+      ]
+    },
+    "45": {
+      "nets": [
+        "VCC_IN"
+      ],
+      "pins": [
+        "U3.2(2)",
+        "SW2.3(3)"
+      ]
+    },
+    "46": {
+      "nets": [],
+      "pins": [
+        "SW2.2(2)",
+        "CN2.1(1)"
+      ]
+    },
+    "51": {
+      "nets": [
+        "PI_DM"
+      ],
+      "pins": [
+        "U6.9(9)",
+        "SW1.3(3)"
+      ]
+    },
+    "52": {
+      "nets": [
+        "PI_DP"
+      ],
+      "pins": [
+        "U6.10(10)",
+        "SW1.6(6)"
+      ]
+    },
+    "56": {
+      "nets": [],
+      "pins": [
+        "F1.1(1)",
+        "U3.1(1)",
+        "U4.1(1)"
+      ]
+    },
+    "66": {
+      "nets": [
+        "SCL"
+      ],
+      "pins": [
+        "U7.13(13)",
+        "H6.2(2)"
+      ]
+    },
+    "67": {
+      "nets": [
+        "SDA"
+      ],
+      "pins": [
+        "U7.12(12)",
+        "H6.1(1)"
+      ]
+    }
+  }
+}

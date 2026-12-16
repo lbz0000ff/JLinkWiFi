@@ -1,0 +1,4 @@
+interface:
+  display_name: "嘉立创 PCB 设计与打样复查"
+  short_description: "核对嘉立创 EDA 工程、器件替代、机械装配、走线和 SMT 下单限制"
+  default_prompt: "用 $jlc-pcb-review 检查当前 PCB 的装配、供料和下单风险。"
