@@ -1,0 +1,24 @@
+# Local EDA backups and intermediate layouts
+/hardware/JLinkWiFi_backup/
+/hardware/*.eprj_backup
+/hardware/*.eprj2-*
+/hardware/*.pre-redesign-*.eprj2
+/hardware/JLinkWiFi-v2*.epro2
+/hardware/*-backup.txt
+/hardware/cost-backup-*/
+/hardware/board2-route-*.json
+/hardware/drc-v2-intermediate.txt
+/hardware/*2026-12-15.xlsx
+/hardware/*2026_12_15.xlsx
+~$*.xlsx
+
+# Local review artifacts
+/_redraw.py
+/_redraw_edits.json
+/gh-check-*.png
+/gh-silk-proof*.png
+/pgm-check-*.png
+
+# Third-party downloads
+/firmware/STM32F072CB/*.bin
+/hardware/models/J9/
